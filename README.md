@@ -220,3 +220,16 @@ Status labels describe documentation maturity; they are not claims of production
 **Governance first · Privacy always · Service by design**
 
 </div>
+
+## Documentation
+
+The working specifications are maintained in [docs/](docs/README.md):
+
+- [Product boundary and operating model](docs/PRODUCT_BOUNDARY.md)
+- [MVP backlog and acceptance gates](docs/MVP_BACKLOG.md)
+- [Security and privacy baseline](docs/SECURITY_PRIVACY_BASELINE.md)
+- [Candidate-administration guardrails](docs/CANDIDATE_ADMINISTRATION_GUARDRAILS.md)
+- [JE-P3 integration contract](docs/INTEGRATION_CONTRACT.md)
+- [16-week roadmap](docs/ROADMAP_16_WEEKS.md)
+
+The cross-platform concept paper is maintained canonically in the [JE-P3 repository](https://github.com/gunaracorp/pppbisnis/blob/main/docs/04_WHITEPAPER_CONCEPT_PAPER_PPP_UNIVERSE.md). PPP Digital retains its own mandate, member data and governance controls.
