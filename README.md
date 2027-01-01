@@ -1,235 +1,385 @@
-
 <div align="center">
 
-# PPP DIGITAL
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:073B32,55:0B6B53,100:173B58&height=225&section=header&text=PPP%20DIGITAL&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Keanggotaan%20%E2%80%A2%20KTA%20Digital%20%E2%80%A2%20Organisasi%20%E2%80%A2%20Kaderisasi&descAlignY=61&descSize=16" width="100%" alt="Spanduk animasi PPP Digital dengan warna hijau dan biru" />
 
-### Digital Membership, Organization & Leadership Platform
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=19&duration=2800&pause=900&color=1BAA78&center=true&vCenter=true&width=900&lines=Melayani+anggota+dengan+proses+digital+yang+tertib.;KTA+Digital+yang+aman%2C+mudah+diverifikasi%2C+dan+terkendali.;Membangun+kapasitas+manusia+dan+organisasi+secara+berkelanjutan." alt="Animasi teks visi PPP Digital" />
+
+<p>
+  <a href="https://pppdigital.id"><img src="https://img.shields.io/badge/PORTAL-pppdigital.id-0B6B53?style=for-the-badge" alt="Portal PPP Digital" /></a>
+  <a href="https://github.com/gunaracorp/pppdigital"><img src="https://img.shields.io/badge/REPOSITORY-PPP%20Digital-173B58?style=for-the-badge&logo=github" alt="Repository PPP Digital" /></a>
+  <a href="https://github.com/gunaracorp/pppbisnis"><img src="https://img.shields.io/badge/ECOSYSTEM-JE--P3-8A6A24?style=for-the-badge" alt="Ekosistem JE-P3" /></a>
+</p>
 
 **Tertib organisasi. Terlindungi datanya. Terukur layanannya.**
 
-[![Platform](https://img.shields.io/badge/Platform-PPP%20Digital-0B6B53?style=for-the-badge)](https://github.com/gunaracorp/pppdigital)
-[![Focus](https://img.shields.io/badge/Focus-Membership%20%7C%20KTA%20%7C%20Academy-245A78?style=for-the-badge)](#01-product-at-a-glance)
-[![Governance](https://img.shields.io/badge/Design-Privacy--First-805AD5?style=for-the-badge)](#08-trust-security--privacy)
-
-**Repository:** [gunaracorp/pppdigital](https://github.com/gunaracorp/pppdigital)  
-**Product:** [pppdigital.id](https://pppdigital.id) · **Business ecosystem:** [JE-P3 / pppbisnis.com](https://github.com/gunaracorp/pppbisnis)
+*Fondasi digital untuk pelayanan keanggotaan, tata kelola organisasi, pendidikan kader, dan administrasi pencalonan yang bertanggung jawab.*
 
 </div>
 
 ---
 
-> PPP Digital is the digital service platform for PPP membership, organizational operations, member services, education and cadre development, and candidate-administration workflows. It makes authorized processes easier to access, easier to verify and easier to audit—while protecting the privacy and rights of members.
+## Selamat datang di PPP Digital
 
-## 01 · Product at a glance
+**PPP Digital** adalah platform layanan digital untuk mendukung proses keanggotaan dan tata kelola organisasi Partai Persatuan Pembangunan (PPP). Platform ini dirancang agar proses yang sebelumnya tersebar di formulir, berkas, pesan, dan spreadsheet dapat dikelola melalui alur yang lebih tertib, mudah ditelusuri, dan dapat diaudit.
 
-PPP Digital is not the JE-P3 marketplace and is not a commercial lead-generation system. It serves the party's authorized organizational workflows.
+PPP Digital bukan marketplace dan bukan alat untuk melakukan profiling pemilih. Fokusnya adalah **melayani anggota, membantu pengurus menjalankan kewenangannya, membangun kapasitas manusia, serta menata administrasi organisasi**.
 
-| Domain | Platform capability |
+> **Visi produk:** setiap anggota memperoleh layanan yang jelas; setiap pengurus bekerja sesuai kewenangan; setiap keputusan administratif memiliki jejak; dan setiap data pribadi dijaga dengan amanah.
+
+## Daftar isi
+
+- [01. Identitas dan mandat](#01-identitas-dan-mandat)
+- [02. Peta fitur utama](#02-peta-fitur-utama)
+- [03. Perjalanan pengguna](#03-perjalanan-pengguna)
+- [04. KTA Digital dan QR aman](#04-kta-digital-dan-qr-aman)
+- [05. Akademi dan pengembangan kader](#05-akademi-dan-pengembangan-kader)
+- [06. Administrasi pencalonan](#06-administrasi-pencalonan)
+- [07. Command Center organisasi](#07-command-center-organisasi)
+- [08. Arsitektur dan integrasi JE-P3](#08-arsitektur-dan-integrasi-je-p3)
+- [09. Keamanan, privasi, dan tata kelola](#09-keamanan-privasi-dan-tata-kelola)
+- [10. Roadmap pembangunan](#10-roadmap-pembangunan)
+- [11. Indikator keberhasilan](#11-indikator-keberhasilan)
+- [12. Dokumentasi proyek](#12-dokumentasi-proyek)
+- [13. Status proyek dan kontribusi](#13-status-proyek-dan-kontribusi)
+
+<a id="01-identitas-dan-mandat"></a>
+## 01. Identitas dan mandat
+
+| Elemen | Penjelasan |
 |---|---|
-| Membership | Registration, contact verification, duplicate review, approval and member services |
-| Digital KTA | Card issuance, QR validation, renewal, suspension, revocation and reissue |
-| Organization | Authorized hierarchy, territorial administration, assignments and activity records |
-| Academy | Education, learning progress, assessment, attendance and certificates |
-| Candidate administration | Document checklist, deadline tracking, completeness review and administrative readiness |
-| Governance | Role-based access, audit trail, complaints, support, reporting and continuity |
+| Nama platform | PPP Digital |
+| Portal | [pppdigital.id](https://pppdigital.id) |
+| Repository | [gunaracorp/pppdigital](https://github.com/gunaracorp/pppdigital) |
+| Mandat | Keanggotaan, KTA Digital, organisasi, pendidikan, administrasi pencalonan |
+| Pengguna | Calon anggota, anggota, pengurus berwenang, pengelola akademi, pemeriksa administrasi |
+| Bahasa utama | Bahasa Indonesia |
+| Prinsip | Amanah, pelayanan, akuntabilitas, perlindungan data, aksesibilitas |
 
-**Product promise:** one accountable digital service for each authorized member and organizational role—not a collection of disconnected forms.
+### Batas yang harus selalu jelas
 
-## 02 · The two-platform model
+PPP Digital dan JE-P3 saling terhubung sebagai bagian dari satu visi besar, tetapi memiliki tujuan, pengelola, basis data, dan arus keuangan yang berbeda.
 
-PPP Digital and JE-P3 are connected initiatives with different purposes, operators, data domains and financial boundaries.
-
-| PPP Digital | PPP Business / JE-P3 |
+| PPP Digital | PPP Bisnis / JE-P3 |
 |---|---|
-| Party membership and organization | Open business and export ecosystem |
-| KTA and member services | Merchant, producer and cooperative services |
-| Education and cadre development | Business and export academy |
-| Candidate-document administration | Village commodity intelligence and export operations |
-| Party governance and audit | Commercial contracts, orders, logistics and settlements |
+| Keanggotaan dan KTA | Pengusaha, produsen, koperasi, eksportir |
+| Tata kelola organisasi | Rantai pasok dan perdagangan |
+| Pendidikan dan kaderisasi | Akademi bisnis dan ekspor |
+| Administrasi pencalonan | Zonasi komoditas dan buyer matching |
+| Audit organisasi | Audit transaksi dan penyelesaian komersial |
 
-A person may independently participate in both platforms, but membership status is not a commercial qualification. JE-P3 access, buyer allocation, price, commissions and business opportunities must never depend on political affiliation, campaign activity or electoral support. Data sharing is purpose-limited, separately authorized and revocable where applicable.
+Keanggotaan PPP tidak boleh menjadi syarat tersembunyi untuk memperoleh buyer, kontrak, komisi, harga khusus, pembiayaan, atau peluang usaha di JE-P3. Data politik tidak menjadi atribut komersial.
 
-## 03 · Core user journeys
+<a id="02-peta-fitur-utama"></a>
+## 02. Peta fitur utama
 
-### A. Member registration and verification
+### A. Keanggotaan digital
 
-Draft → Submitted → Contact verified → Administrative review → Approved / Rejected / Needs correction → Active
+- Pendaftaran anggota melalui formulir bertahap dan ramah ponsel.
+- Verifikasi kontak dan pemeriksaan kelengkapan administrasi.
+- Antrean pemeriksaan bagi petugas sesuai kewenangan.
+- Nomor anggota dan status keanggotaan yang tertib.
+- Permintaan perbaikan data dan pelacakan status.
+- Riwayat perubahan yang dapat diaudit.
 
-Every decision records the authorized actor, timestamp, reason, evidence reference and audit event. Duplicate detection supports human review; it must not automatically deny a legitimate applicant.
+### B. KTA Digital
 
-### B. Digital KTA
+- Kartu digital dengan foto anggota sesuai kebijakan dan persetujuan yang berlaku.
+- Nomor identitas keanggotaan yang unik.
+- QR untuk validasi status kartu.
+- Penerbitan, perpanjangan, pembekuan, pencabutan, dan penerbitan ulang.
+- Tampilan kartu yang nyaman di ponsel dan siap dicetak.
+- Validasi publik hanya menampilkan informasi minimum.
 
-Eligible → Issued → Active → Renewal due → Renewed / Suspended / Revoked / Reissued
+### C. Manajemen organisasi
 
-KTA QR codes use an opaque, signed and revocable reference. They must not expose NIK, date of birth, phone number, address, identity-document images or membership history. Public validation returns only the minimum information needed to confirm card validity.
+- Direktori struktur organisasi berdasarkan data resmi dan keputusan yang sah.
+- Pengelolaan wilayah, unit, jabatan, dan masa penugasan.
+- Hak akses berdasarkan peran dan lingkup kewenangan.
+- Surat, agenda, penugasan, dan tindak lanjut.
+- Rekap aktivitas dan laporan organisasi.
+- Mekanisme pengaduan serta layanan bantuan.
 
-### C. Learning and cadre development
+### D. Akademi dan kaderisasi
 
-Enrolled → Learning → Assessment → Completed → Certificate issued
+- Katalog kelas dan materi pembelajaran.
+- Pendaftaran peserta dan pengelolaan kelas.
+- Video, modul, bahan bacaan, dan pembelajaran mandiri.
+- Evaluasi, asesmen, presensi, dan sertifikat.
+- Rekam perkembangan belajar milik peserta.
+- Pelatihan kepemimpinan, organisasi, kebijakan publik, etika, dan tata kelola.
 
-Learning records belong to the learner. Course completion is not an automatic candidate endorsement or political ranking.
+### E. Administrasi pencalonan
 
-### D. Candidate administration
+- Kalender dan tenggat administratif.
+- Checklist dokumen berdasarkan aturan yang telah ditinjau.
+- Unggah dan pemeriksaan dokumen secara privat.
+- Status kelengkapan dan permintaan koreksi.
+- Penugasan pemeriksa dan catatan audit.
+- Laporan kesiapan administrasi untuk organ partai yang berwenang.
 
-Application → Checklist → Documents submitted → Completeness review → Legal/administrative verification → Correction → Ready for authorized decision → Closed
+**Batas penting:** sistem membantu administrasi dan kelengkapan dokumen. Sistem tidak memilih, memberi peringkat politik, mengotomatisasi endorsement, memprofilkan pemilih, atau menggantikan keputusan organ partai yang berwenang.
 
-The platform organizes documents and deadlines. It does not select candidates, replace party decision-makers, predict voter behavior or automate political judgments. Applicable internal rules and election regulations must be reviewed by authorized legal personnel and maintained as versioned sources.
+<a id="03-perjalanan-pengguna"></a>
+## 03. Perjalanan pengguna
 
-## 04 · Product principles
+### Alur pendaftaran anggota
 
-1. **Legitimate authority:** every approval and privileged action has an accountable owner.
-2. **Privacy by design:** collect only necessary data for a clearly stated purpose and lawful basis.
-3. **Fair process:** applicants can correct records, understand status and access support.
-4. **Separation of duties:** submission, review, approval, security administration and audit are distinct responsibilities.
-5. **Traceability:** sensitive changes create durable audit events.
-6. **Accessibility:** mobile-first, low-bandwidth friendly, readable and usable by members with different digital skills.
-7. **No political inducement:** no vote buying, supporter scoring, voter profiling or benefits conditioned on electoral support.
-8. **No commercial cross-use by default:** party membership data is not a JE-P3 marketing list.
+```mermaid
+flowchart TD
+    A["Calon anggota membuka portal"] --> B["Membaca informasi dan pemberitahuan privasi"]
+    B --> C["Mengisi formulir pendaftaran"]
+    C --> D["Verifikasi kontak"]
+    D --> E["Pemeriksaan administrasi"]
+    E --> F{"Hasil pemeriksaan"}
+    F -->|"Perlu perbaikan"| G["Pemohon melengkapi data"]
+    G --> E
+    F -->|"Disetujui"| H["Nomor anggota diterbitkan"]
+    H --> I["KTA Digital diterbitkan"]
+    F -->|"Tidak disetujui"| J["Alasan dan jalur tindak lanjut"]
+```
 
-## 05 · User roles
+### Alur siklus keanggotaan
 
-Role definitions must be mapped to the currently valid AD/ART, official organizational decisions and delegated authority. Illustrative roles include:
+```mermaid
+stateDiagram-v2
+    [*] --> Draf
+    Draf --> Diajukan
+    Diajukan --> VerifikasiKontak
+    VerifikasiKontak --> Pemeriksaan
+    Pemeriksaan --> PerluPerbaikan
+    PerluPerbaikan --> Pemeriksaan
+    Pemeriksaan --> Aktif: Disetujui
+    Pemeriksaan --> Ditolak: Tidak disetujui
+    Aktif --> Dibekukan
+    Dibekukan --> Aktif: Dipulihkan
+    Aktif --> Berakhir
+    Aktif --> Dicabut
+```
 
-- Member / applicant
-- Membership verifier
-- Local organizational operator
-- Regional organizational operator
-- Central organizational operator
-- Academy instructor / learner-support officer
-- Candidate-administration reviewer
-- Legal/compliance reviewer
-- Privacy officer / data protection contact
-- Security administrator
-- Independent auditor / oversight role
-- Platform administrator
+Setiap perubahan status wajib memiliki pelaku, waktu, alasan, dan bukti yang relevan. Pemeriksaan duplikasi hanya menjadi sinyal untuk ditinjau manusia, bukan alasan penolakan otomatis.
 
-Authorization must be enforced server-side with least privilege and organizational-scope checks. Hiding a button in the browser is not access control.
+<a id="04-kta-digital-dan-qr-aman"></a>
+## 04. KTA Digital dan QR aman
 
-## 06 · Logical product architecture
+KTA Digital adalah kredensial keanggotaan, bukan salinan basis data anggota.
 
-    Member & Applicant Experience ─┐
-    Organization Operations ───────┼── PPP Digital Application
-    Academy & Candidate Services ──┘             │
-                                                  ├── Identity & Access Control
-                                                  ├── Membership Domain
-                                                  ├── KTA & QR Validation
-                                                  ├── Learning Domain
-                                                  ├── Candidate Administration
-                                                  ├── Audit & Reporting
-                                                  └── PPP Digital Data Store
-                                                           │
-                          Explicit, purpose-limited consent │
-                                                           ▼
-                                                JE-P3 Integration Gateway
-                                                           │
-                                                           ▼
-                                                  PPP Business / JE-P3
+**Fitur yang dirancang:**
 
-This is a logical target architecture, not a claim that every component is already implemented. The actual framework, database, authentication provider, hosting and deployment model must be confirmed through a repository and environment audit before implementation decisions are locked.
+1. Foto, nama tampilan, nomor KTA, unit organisasi, dan status yang disetujui untuk ditampilkan.
+2. QR berisi referensi acak atau token validasi bertanda tangan yang dapat dicabut.
+3. Halaman validasi menampilkan status kartu secara minimum.
+4. Kartu dapat dinonaktifkan segera ketika hilang, tidak berlaku, atau perlu diterbitkan ulang.
+5. Riwayat penerbitan dan perubahan dapat diperiksa petugas berwenang.
 
-## 07 · Build sequence
+**Informasi yang tidak boleh ditanam dalam QR publik:** NIK, tanggal lahir lengkap, nomor telepon, alamat rumah, foto dokumen identitas, catatan internal, dan riwayat keanggotaan.
 
-| Stage | Priority | Outcome |
-|---|---:|---|
-| Foundation | P0 | Repository audit, authority matrix, data map, product boundary and threat model |
-| Member MVP | P0 | Registration, contact verification, review queue, member profile and lifecycle |
-| KTA MVP | P0 | Card generation, private QR validation, revoke and reissue |
-| Organization | P1 | Territory-scoped roles, organization directory and operator workflows |
-| Academy | P1 | Course catalog, progress, assessment, attendance and certificates |
-| Candidate administration | P2 | Versioned checklist, deadlines, evidence and readiness workflow |
-| Scale & assurance | P2 | Performance, accessibility, DR, independent security review and analytics |
+<a id="05-akademi-dan-pengembangan-kader"></a>
+## 05. Akademi dan pengembangan kader
 
-**Do not build every module at once.** Complete and test the member/KTA workflow before broadening the application.
+Akademi PPP Digital bertujuan menjadikan pendidikan sebagai proses yang terukur, bukan sekadar kumpulan video.
 
-## 08 · Trust, security & privacy
+| Jalur belajar | Materi contoh | Bukti hasil |
+|---|---|---|
+| Literasi organisasi | AD/ART, struktur, tata tertib, layanan anggota | Asesmen dasar |
+| Kepemimpinan | Etika, amanah, komunikasi, pengambilan keputusan | Proyek pembelajaran |
+| Tata kelola | Administrasi, arsip, rapat, pelaporan, audit | Praktik dan evaluasi |
+| Kebijakan publik | Analisis masalah, pelayanan, anggaran, regulasi | Studi kasus |
+| Kompetensi digital | Keamanan akun, data, alat kolaborasi | Uji kompetensi |
+| Persiapan administrasi caleg | Regulasi, dokumen, tenggat, integritas | Checklist dan asesmen |
 
-Minimum controls before production:
+Sertifikat menunjukkan penyelesaian materi atau kompetensi yang diuji. Sertifikat bukan endorsement maupun jaminan pencalonan.
 
-- Document data controller/processor roles, purpose, lawful basis, recipients and retention.
-- Maintain a data inventory, classification, privacy notice and data-subject request workflow.
-- Enforce MFA for privileged users, secure sessions, rate limits and least-privilege access.
-- Protect files with private object storage, malware scanning and expiring download URLs.
-- Encrypt data in transit and at rest; protect secrets with a managed secret store.
-- Log privileged reads and writes without copying sensitive payloads into logs.
-- Use synthetic data in development and staging.
-- Test backup restoration, incident response and account recovery.
-- Conduct security testing and privacy review before each material release.
+<a id="06-administrasi-pencalonan"></a>
+## 06. Administrasi pencalonan
 
-**Never commit:** PATs, API keys, passwords, private keys, production environment files, real member data, KTP/passport images, production database dumps or unredacted support records.
+Modul ini berfungsi sebagai **Candidate Administration Workspace**.
 
-## 09 · Repository map
+- Template checklist per jenis proses dan periode.
+- Versi aturan beserta tanggal berlaku dan sumber rujukan.
+- Kalender tenggat dan peringatan.
+- Ruang dokumen privat.
+- Pemisahan pemohon, pemeriksa, penasihat hukum, dan pengambil keputusan.
+- Laporan dokumen kurang, perlu perbaikan, lengkap, atau menunggu keputusan.
+- Catatan konflik kepentingan dan audit pemeriksaan.
 
-    pppdigital/
-    ├── README.md
-    ├── docs/
-    │   ├── README.md
-    │   ├── PRODUCT_BOUNDARY.md
-    │   ├── MVP_BACKLOG.md
-    │   ├── SECURITY_PRIVACY_BASELINE.md
-    │   ├── INTEGRATION_CONTRACT.md
-    │   ├── ROADMAP_16_WEEKS.md
-    │   └── DOCUMENT_REGISTER_39.md
-    └── references/
-        └── README.md
+Setiap interpretasi hukum, pengecualian, verifikasi kelayakan, seleksi, dan keputusan akhir menjadi tanggung jawab manusia/organ yang berwenang. Aturan harus diperiksa kembali sebelum digunakan pada setiap siklus pemilu.
 
-The map describes the intended documentation layout. Source-code folders should be added only after the repository audit confirms the current application structure.
+<a id="07-command-center-organisasi"></a>
+## 07. Command Center organisasi
 
-## 10 · Documentation & delivery
+Command Center dirancang sebagai ruang kerja pengurus sesuai peran, bukan dashboard yang membuka semua data kepada semua orang.
 
-Start with the [documentation index](docs/README.md):
+| Area | Kapabilitas |
+|---|---|
+| Ringkasan | Statistik layanan, antrean, dan pekerjaan tertunda |
+| Organisasi | Direktori unit, struktur, jabatan, dan masa tugas |
+| Keanggotaan | Pendaftaran, verifikasi, status dan layanan anggota |
+| KTA | Penerbitan, validasi, masa berlaku, dan pencabutan |
+| Akademi | Kelas, peserta, materi, asesmen dan sertifikat |
+| Administrasi | Dokumen, tenggat, pemeriksaan dan persetujuan |
+| Notifikasi | Pemberitahuan aktivitas dan tugas yang memerlukan tindakan |
+| Pencarian | Pencarian global sesuai hak akses |
+| Audit | Riwayat perubahan dan aktivitas istimewa |
+| Pelaporan | Rekap agregat sesuai kewenangan |
 
-- [Product boundary and workflows](docs/PRODUCT_BOUNDARY.md)
-- [MVP backlog and exit gates](docs/MVP_BACKLOG.md)
-- [Security and privacy baseline](docs/SECURITY_PRIVACY_BASELINE.md)
-- [JE-P3 integration contract](docs/INTEGRATION_CONTRACT.md)
-- [16-week delivery roadmap](docs/ROADMAP_16_WEEKS.md)
-- [39-document register](docs/DOCUMENT_REGISTER_39.md)
+### Pola akses
 
-Each controlled document should carry an owner, approver, version, effective date, classification, source of truth and review date.
+- Anggota hanya melihat datanya sendiri dan layanan yang tersedia.
+- Pengurus wilayah mengakses data sesuai lingkup tugas yang sah.
+- Pemeriksa hanya mengakses dokumen yang ditugaskan.
+- Administrator teknologi tidak otomatis berwenang menyetujui keanggotaan atau pencalonan.
+- Auditor mendapatkan akses pemeriksaan yang terdokumentasi.
 
-## 11 · Product status
+<a id="08-arsitektur-dan-integrasi-je-p3"></a>
+## 08. Arsitektur dan integrasi JE-P3
+
+### Arsitektur logis
+
+```mermaid
+flowchart TB
+    A["Anggota dan calon anggota"] --> B["PPP Digital"]
+    C["Pengurus berwenang"] --> B
+    D["Akademi dan administrasi"] --> B
+    B --> E["Identitas dan hak akses"]
+    B --> F["Layanan keanggotaan"]
+    B --> G["KTA dan validasi QR"]
+    B --> H["Akademi"]
+    B --> I["Administrasi pencalonan"]
+    B --> J["Audit dan pelaporan"]
+    E --> K[("Basis data PPP Digital")]
+    F --> K
+    G --> K
+    H --> K
+    I --> K
+    J --> L[("Penyimpanan audit terbatas")]
+    B -. "Taut akun opsional dan terbatas" .-> M["Gerbang integrasi"]
+    M -. "Tidak mengirim atribut politik" .-> N["JE-P3 / PPP Bisnis"]
+```
+
+### Integrasi yang diperbolehkan
+
+- Pengguna dapat memilih untuk menautkan akun jika ada kebutuhan yang jelas.
+- Pertukaran identitas minimum menggunakan API yang diautentikasi.
+- Tujuan penggunaan, pihak penerima, masa berlaku, dan pencabutan tautan harus dijelaskan.
+- Tidak ada koneksi langsung antarbasis data.
+- Tidak ada sinkronisasi massal daftar anggota ke JE-P3.
+
+### Integrasi yang dilarang secara default
+
+Status anggota PPP, jabatan partai, status caleg, catatan organisasi, aktivitas kampanye, pandangan politik, dan data pemilih tidak boleh menjadi atribut komersial di JE-P3.
+
+<a id="09-keamanan-privasi-dan-tata-kelola"></a>
+## 09. Keamanan, privasi, dan tata kelola
+
+Kepercayaan tidak boleh hanya menjadi slogan. Ia harus dibangun melalui kontrol sistem.
+
+- MFA untuk akun dengan hak istimewa.
+- Hak akses minimum dan pemeriksaan lingkup organisasi di sisi server.
+- Enkripsi data saat dikirim dan disimpan.
+- Penyimpanan dokumen privat dan tautan unduh berumur terbatas.
+- Pencatatan aktivitas sensitif tanpa memasukkan data rahasia ke dalam log.
+- Pengelolaan retensi, koreksi, ekspor, dan penghapusan data sesuai dasar hukum.
+- Pemindaian dependensi dan rahasia sebelum commit.
+- Backup serta uji pemulihan berkala.
+- Prosedur respons insiden dan pemberitahuan sesuai kewajiban hukum.
+- Pengujian keamanan sebelum peluncuran.
+
+### Rujukan tata kelola
+
+Dokumen hukum yang perlu menjadi dasar pemeriksaan oleh penasihat hukum antara lain:
+
+- UU 2/2008 tentang Partai Politik sebagaimana diubah dengan UU 2/2011.
+- UU 7/2017 tentang Pemilihan Umum beserta perubahan dan putusan yang mengikat.
+- UU 27/2022 tentang Pelindungan Data Pribadi.
+- Peraturan terkait penyelenggaraan sistem elektronik yang berlaku.
+
+Rujukan hukum harus diverifikasi ulang sebelum fitur produksi digunakan.
+
+<a id="10-roadmap-pembangunan"></a>
+## 10. Roadmap pembangunan
+
+| Tahap | Fokus | Hasil |
+|---|---|---|
+| 1. Fondasi | Audit repo, mandat, AD/ART, data dan kewenangan | Peta kondisi awal |
+| 2. Desain | PRD, alur pengguna, model data, keamanan | Spesifikasi disetujui |
+| 3. MVP anggota | Registrasi, verifikasi, antrean pemeriksaan | Siklus anggota berjalan |
+| 4. KTA | QR, validasi, pencabutan dan penerbitan ulang | KTA aman |
+| 5. Organisasi | Struktur, peran, wilayah, penugasan | Command Center awal |
+| 6. Akademi | Kelas, materi, asesmen | Pembelajaran terukur |
+| 7. Administrasi caleg | Checklist dan dokumen sesuai aturan | Workflow administratif |
+| 8. Assurance | UAT, keamanan, privasi, backup | Bukti kesiapan pilot |
+| 9. Pilot | Peluncuran terbatas dan evaluasi | Keputusan lanjut atau perbaikan |
+
+Jadwal 16 minggu dalam [dokumen roadmap](docs/ROADMAP_16_WEEKS.md) adalah target perencanaan, bukan jaminan peluncuran. Produksi hanya dilakukan setelah seluruh gerbang keamanan, hukum, privasi, dan operasional terpenuhi.
+
+<a id="11-indikator-keberhasilan"></a>
+## 11. Indikator keberhasilan
+
+Keberhasilan tidak diukur hanya dari jumlah akun.
+
+- Rasio formulir pendaftaran selesai.
+- Median waktu verifikasi.
+- Persentase data yang perlu diperbaiki.
+- Keandalan penerbitan dan validasi KTA.
+- Waktu penyelesaian permintaan layanan anggota.
+- Tingkat penyelesaian pembelajaran.
+- Kelengkapan administrasi dan kepatuhan tenggat.
+- Jumlah insiden akses tidak sah.
+- Kepuasan anggota dan pengurus.
+- Ketersediaan layanan dan keberhasilan pemulihan backup.
+
+<a id="12-dokumentasi-proyek"></a>
+## 12. Dokumentasi proyek
+
+Dokumentasi yang menjadi acuan kerja:
+
+| Dokumen | Tujuan |
+|---|---|
+| [Indeks dokumentasi](docs/README.md) | Pintu masuk seluruh spesifikasi |
+| [Batas produk dan mandat](docs/PRODUCT_BOUNDARY.md) | Memisahkan peran PPP Digital dan JE-P3 |
+| [MVP Backlog](docs/MVP_BACKLOG.md) | Urutan fitur dan kriteria penerimaan |
+| [Keamanan dan privasi](docs/SECURITY_PRIVACY_BASELINE.md) | Kontrol minimum |
+| [Administrasi pencalonan](docs/CANDIDATE_ADMINISTRATION_GUARDRAILS.md) | Batas otomatisasi dan keputusan manusia |
+| [Kontrak integrasi JE-P3](docs/INTEGRATION_CONTRACT.md) | Aturan pertukaran data |
+| [Roadmap 16 minggu](docs/ROADMAP_16_WEEKS.md) | Jadwal dan gerbang pekerjaan |
+
+**Dokumen induk ekosistem:** [PPP Universe Concept Paper di repository JE-P3](https://github.com/gunaracorp/pppbisnis/blob/main/docs/04_WHITEPAPER_CONCEPT_PAPER_PPP_UNIVERSE.md).
+
+<a id="13-status-proyek-dan-kontribusi"></a>
+## 13. Status proyek dan kontribusi
+
+### Status yang diketahui
 
 | Area | Status |
 |---|---|
-| Product boundary | Defined as target direction |
-| Logical workflows | Initial specification |
-| MVP backlog | Prioritized for discovery |
-| Legal/authority mapping | Requires approved PPP source documents and legal review |
-| Repository implementation | Pending technical audit |
-| Production readiness | Not yet certified |
+| Mandat dan batas produk | Sudah didefinisikan dalam dokumentasi |
+| README dan dokumentasi | Tersedia di repository |
+| Backlog MVP | Sudah diprioritaskan |
+| Implementasi aplikasi | Perlu audit source code |
+| Integrasi produksi | Belum disertifikasi |
+| Kesiapan produksi | Belum dinyatakan siap |
 
-Status labels describe documentation maturity; they are not claims of production capability.
+Dokumentasi target tidak berarti fitur sudah selesai dibuat atau telah lolos audit.
 
-## 12 · Working agreements
+### Cara berkontribusi
 
-- Work in small, reviewable pull requests.
-- Never overwrite an unknown production convention without inspection.
-- Add migrations and tests with schema changes.
-- Document API and permission changes.
-- Keep secrets and real personal data out of Git.
-- Require product-owner and technical review for scope changes.
-- Treat legal requirements as versioned sources with an owner and review date.
+1. Baca dokumen produk dan backlog sebelum mengubah ruang lingkup.
+2. Buat perubahan kecil dengan tujuan yang jelas.
+3. Tambahkan pengujian dan dokumentasi untuk perubahan perilaku.
+4. Jangan pernah memasukkan token, password, file .env, atau data anggota nyata.
+5. Perubahan hak akses, data, dan alur persetujuan harus ditinjau pemilik yang berwenang.
+6. Gunakan Pull Request dan catatan perubahan yang dapat ditinjau.
 
----
+### Prinsip akhir
+
+PPP Digital dibangun untuk melayani, bukan mengawasi tanpa batas; memudahkan, bukan mengurangi hak; dan menertibkan proses, bukan menggantikan amanah manusia.
 
 <div align="center">
 
-**PPP DIGITAL**  
-*One trusted digital service for membership, organization and leadership development.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:173B58,55:0B6B53,100:073B32&height=135&section=footer" width="100%" alt="Ornamen penutup PPP Digital" />
 
-**Governance first · Privacy always · Service by design**
+**PPP DIGITAL — Pelayanan yang Tertib, Organisasi yang Kuat.**
+
+[Portal](https://pppdigital.id) · [GitHub](https://github.com/gunaracorp/pppdigital) · [JE-P3](https://github.com/gunaracorp/pppbisnis)
 
 </div>
-
-## Documentation
-
-The working specifications are maintained in [docs/](docs/README.md):
-
-- [Product boundary and operating model](docs/PRODUCT_BOUNDARY.md)
-- [MVP backlog and acceptance gates](docs/MVP_BACKLOG.md)
-- [Security and privacy baseline](docs/SECURITY_PRIVACY_BASELINE.md)
-- [Candidate-administration guardrails](docs/CANDIDATE_ADMINISTRATION_GUARDRAILS.md)
-- [JE-P3 integration contract](docs/INTEGRATION_CONTRACT.md)
-- [16-week roadmap](docs/ROADMAP_16_WEEKS.md)
-
-The cross-platform concept paper is maintained canonically in the [JE-P3 repository](https://github.com/gunaracorp/pppbisnis/blob/main/docs/04_WHITEPAPER_CONCEPT_PAPER_PPP_UNIVERSE.md). PPP Digital retains its own mandate, member data and governance controls.
